@@ -1,0 +1,25 @@
+{
+  "memories": [
+    {
+      "id": 1,
+      "content": "Boss's name is Yousaf. Roles & Skills: Frontend Developer, Backend Developer, Full-Stack Developer, WordPress Developer, and Shopify Store Developer.",
+      "category": "profile",
+      "source": "assistant",
+      "created_at": "2026-12-07T11:31:06.796340"
+    },
+    {
+      "id": 2,
+      "content": "Yousaf works as a freelancer offering Frontend, Backend, Full-Stack, WordPress, and Shopify store development services. He acquires/hunts clients via social media rather than relying on a single freelancing platform. Clients are mostly local (Pakistan), with 1-2 international clients.",
+      "category": "services_and_clients",
+      "source": "assistant",
+      "created_at": "2026-12-07T11:31:06.807618"
+    },
+    {
+      "id": 3,
+      "content": "Yousaf is launching his own Shopify Dropshipping store. Product hunting/sourcing is from HHC & AR Dropshipping. Ads will run via Meta Ads, and the store's social media profiles are already ready.",
+      "category": "dropshipping_business",
+      "source": "assistant",
+      "created_at": "2026-12-07T11:31:06.818830"
+    }
+  ]
+}
